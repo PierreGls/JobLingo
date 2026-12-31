@@ -4,6 +4,22 @@ Application web locale pour chercher un emploi en France : elle rassemble les an
 
 L'application tourne sur votre ordinateur et s'ouvre dans le navigateur.
 
+## Aperçu
+
+Les offres et les entreprises de ces captures sont fictives.
+
+### Accueil
+
+![Accueil : série de 12 jours, semaine en cours, bouton Actualiser et candidatures à relancer](docs/accueil.png)
+
+### Mes offres
+
+![Mes offres : annonces avec leur pourcentage de match, les compétences trouvées et manquantes](docs/offres.png)
+
+### Statistiques
+
+![Statistiques : compteurs, offres par actualisation et candidatures par semaine](docs/stats.png)
+
 ## Fonctionnalités
 
 - **Accueil** : actualisation des offres, série de jours, semaine en cours et candidatures à relancer.
