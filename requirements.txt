@@ -1,0 +1,2 @@
+# Seulement pour lire le CV (le reste n'utilise que la bibliothèque standard).
+pypdf

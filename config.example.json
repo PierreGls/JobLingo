@@ -1,0 +1,39 @@
+{
+  "centre": {
+    "nom": "Dijon",
+    "latitude": 47.322,
+    "longitude": 5.0415,
+    "code_insee": "21231"
+  },
+  "rayon_km": 30,
+  "fenetre_heures": 168,
+  "requetes": [
+    "développeur",
+    "développeur web"
+  ],
+  "competences": {
+    "javascript": 8,
+    "python": 8,
+    "sql": 5,
+    "anglais": 5
+  },
+  "competences_coeur": [
+    "javascript",
+    "python"
+  ],
+  "titres_acceptes": [],
+  "mots_exclus": [
+    "stage",
+    "alternance",
+    "apprentissage",
+    "stagiaire"
+  ],
+  "teletravail": false,
+  "relance_jours": 7,
+  "conservation_max": 300,
+  "conservation_mois": 3,
+  "salaire_minimum": 0,
+  "annees_experience": 0,
+  "niveau_formation": "bac",
+  "categorie_informatique": true
+}

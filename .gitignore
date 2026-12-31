@@ -1,0 +1,29 @@
+# Clés d'API
+.env
+API.json
+
+# Documents personnels
+cv/
+Myprofil.txt
+demande-acces-api-recherche-offres-emploi.pdf
+
+# Profil, suivi et historique
+config.json
+suivi.json
+supprimees.json
+serie.json
+historique.json
+deja_vues.json
+
+# Fichiers générés
+offres_cache.json
+lecture_pages.json
+*_quota.json
+sorties/
+__pycache__/
+*.tmp
+
+# Anciennes versions et outils locaux
+sauvegarde/
+.impeccable/
+.claude/
